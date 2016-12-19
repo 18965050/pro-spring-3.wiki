@@ -77,7 +77,9 @@ spring aop名词空间配置:
 - @DeclareParents: introduction类型的aop
 
 上述方式二(aop namespace)和方式三(aspectj annotation)有些区别:
+
 1. 方式二只适用于"singleton" bean
+
 2. 方式二不能对多个pointcut定义advice
 
 ### 通知执行顺序

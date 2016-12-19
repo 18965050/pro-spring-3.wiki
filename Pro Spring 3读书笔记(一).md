@@ -89,7 +89,9 @@ JDK中的PropertyEditor用于对象属性值和String类型之间的相互转换
 ![Spring PropertyEditor-2](attachment/img/1/spring-propertyeditor-2.png)
 
 自定义PropertyEditor:
+
 1. 继承PropertyEditorSupport,实现setAsText()方法
+
 2. 将其注册到org.springframework.beans.factory.config.CustomEditorConfigurer.customEditors 属性中去
 
 ## ApplicationContext配置
